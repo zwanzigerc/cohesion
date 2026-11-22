@@ -1,7 +1,7 @@
 # Cohesion
 
 This repository contains Agda formalizations in cohesive homotopy type theory and
-Lean formalizations of (pre)cohesive geometric morphisms. Its original purpose was its answers to some open problems in cohesive HoTT and the Lawvere-Menni precohesion problem.
+Lean formalizations of (pre)cohesive geometric morphisms. Its original purpose was its answers to some open problems in cohesive HoTT and the Lawvere-Menni precohesion problem. The code is AI-generated and the open problem solutions were interactively elicited from AI models.
 
 - [Lawvere–Menni precohesion problem](#lawveremenni-precohesion-problem)
 - [Six nLab open problems and their resolutions](docs/shulman.md#the-nlab-open-problems)
