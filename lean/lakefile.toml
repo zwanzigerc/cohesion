@@ -11,7 +11,7 @@ rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
 [[require]]
 name = "elementaryToposes"
 git = "https://github.com/zwanzigerc/elementary-toposes.git"
-rev = "8f66f8efceb08d36eb9ef788cc1e8f2d2c79811f"
+rev = "eb7607cf78a3146ce8d51f672c309497ea059fe5"
 
 [[lean_lib]]
 name = "Counterexample"

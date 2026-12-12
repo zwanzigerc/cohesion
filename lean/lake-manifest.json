@@ -115,10 +115,10 @@
       "type": "git",
       "subDir": null,
       "scope": "",
-      "rev": "8f66f8efceb08d36eb9ef788cc1e8f2d2c79811f",
+      "rev": "eb7607cf78a3146ce8d51f672c309497ea059fe5",
       "name": "elementaryToposes",
       "manifestFile": "lake-manifest.json",
-      "inputRev": "8f66f8efceb08d36eb9ef788cc1e8f2d2c79811f",
+      "inputRev": "eb7607cf78a3146ce8d51f672c309497ea059fe5",
       "inherited": false,
       "configFile": "lakefile.toml"
     }

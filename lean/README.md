@@ -2,7 +2,7 @@
 
 The [Lawvere–Menni problem](../docs/lawvere-menni.md) asks whether every pre-cohesive geometric morphism is locally connected. The [presheaf counterexample](Counterexample/Main.lean) shows that pre-cohesion alone is insufficient. Adding [Lawvere’s Continuity axiom](Cohesion/Cohesive.lean) gives a positive answer for elementary toposes.
 
-The proofs depend on [elementary-toposes](https://github.com/zwanzigerc/elementary-toposes), pinned in the [manifest](lake-manifest.json). We gratefully acknowledge **Bhavik Mehta** for his [Lean 3 formalization](https://github.com/b-mehta/topos/tree/c9032b11789e36038bc841a1e2b486972421b983), its influence on this project and the power-object proofs adapted in that library. See the [source and license notices](THIRD_PARTY_NOTICES.md).
+The proofs depend on [elementary-toposes](https://github.com/zwanzigerc/elementary-toposes), pinned in the [manifest](lake-manifest.json). We gratefully acknowledge **Bhavik Mehta** for his [Lean 3 formalization](https://github.com/b-mehta/topos/tree/c9032b11789e36038bc841a1e2b486972421b983), its influence on this project and the power-object proofs adapted in that library. See the [source and license notices](THIRD_PARTY_NOTICES.md) and the [credits for imported code](https://github.com/zwanzigerc/elementary-toposes/blob/eb7607cf78a3146ce8d51f672c309497ea059fe5/credits/README.md).
 
 ## Local connectedness
 
