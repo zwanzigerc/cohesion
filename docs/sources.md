@@ -1,6 +1,6 @@
 # Source credits and redistribution terms
 
-The Agda development runs against a pinned TypeTopology checkout. The Lean development uses mathlib and includes a port of part of an earlier Lean library. The tables identify upstream code incorporated into the source separately from libraries loaded by the checker and mathematical proofs used as references.
+The Agda development runs against a pinned TypeTopology checkout. The Lean development uses pinned revisions of mathlib and elementary-toposes. The tables identify upstream code incorporated into the source separately from libraries loaded by the checker and mathematical proofs used as references.
 
 ## Agda
 
@@ -26,11 +26,8 @@ Michael Shulman's paper supplies the real-cohesive axioms and the original state
 
 ## Lean
 
-Lean uses mathlib4 at `d13f23b723b8a846827a245b89c10fc7d3f11612` with Lean 4.34.1. Lake downloads mathlib and its transitive dependencies at the commits in the manifest. The public sources include project proofs and selected files from the Lean 4 port described below. [mathlib4 license, Apache 2.0](https://github.com/leanprover-community/mathlib4/blob/d13f23b723b8a846827a245b89c10fc7d3f11612/LICENSE) · [Lake manifest](../lean/lake-manifest.json)
+**Bhavik Mehta’s [Lean 3 library](https://github.com/b-mehta/topos/tree/c9032b11789e36038bc841a1e2b486972421b983)** influenced this formalization. The [elementary-toposes dependency](https://github.com/zwanzigerc/elementary-toposes) includes adaptations of his power-object proofs. Its [acknowledgments](https://github.com/zwanzigerc/elementary-toposes/blob/eb7607cf78a3146ce8d51f672c309497ea059fe5/ACKNOWLEDGMENTS.md) describe the provenance of the other proofs.
 
-| Source at the revision used | Use and permission |
-| --- | --- |
-| Bhavik Mehta, `b-mehta/topos`, `src/power.lean` at `c9032b11789e36038bc841a1e2b486972421b983` | The file names Mehta as author and explicitly releases it under Apache 2.0. The public power-object port retains the copyright and modification notice and ships the Apache 2.0 license. [Original file header](https://github.com/b-mehta/topos/blob/c9032b11789e36038bc841a1e2b486972421b983/src/power.lean#L1-L6) · [Lean 4 adaptation](../lean/ToposPort/PowerObjects.lean) · [License](../lean/ToposPort/LICENSE) |
-| Mehta, `equiv.lean`, `locally_cartesian_closed.lean`, `topos.lean` and `sheaf.lean` in that same repository | The local formalization identifies these as sources for further ports. The four upstream files have no license notice, and the pinned repository has no project-wide license. The Apache notice in `power.lean` is specific to that file. Redistribution permission for adaptations of these four files has not been established. The public Lean targets omit the affected ports and the proofs that require them. [Pinned upstream tree](https://github.com/b-mehta/topos/tree/c9032b11789e36038bc841a1e2b486972421b983/src) |
+Mehta’s [power-object source](https://github.com/b-mehta/topos/blob/c9032b11789e36038bc841a1e2b486972421b983/src/power.lean#L1-L6) names him as author and specifies Apache 2.0. The adaptations retain the copyright and modification notices and [license text](https://github.com/zwanzigerc/elementary-toposes/blob/eb7607cf78a3146ce8d51f672c309497ea059fe5/ToposPort/LICENSE). We do not extend that notice to other files in his repository. The earlier ports of `equiv.lean`, `locally_cartesian_closed.lean`, `topos.lean` and `sheaf.lean` are absent from the build.
 
-This affects publication of the complete Lean proof of the positive Lawvere–Menni theorem and of the assembled long-ray and pointless-end models. The checked mathematical results and the public source coverage are distinguished in the [Lean guide](../lean/README.md).
+See the [Lean source credits](../lean/THIRD_PARTY_NOTICES.md) for file-specific notices and references at the pinned revisions. [Lake](../lean/lake-manifest.json) downloads the elementary topos library, mathlib and their dependencies.

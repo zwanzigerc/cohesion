@@ -16,8 +16,6 @@ closed under the three closure operations of the site:
   connected).
 
 Consequently every good space has pairwise finite height (`Good.pairwise`).
-This replaces the separate dense-finite-part argument for the initial closure
-and the overlap chains of the draft by one induction.
 -/
 
 noncomputable section

@@ -6,7 +6,7 @@ Lean formalizations of (pre)cohesive geometric morphisms. Its original purpose w
 - [Lawvere–Menni precohesion problem](#lawveremenni-precohesion-problem)
 - [Six nLab open problems and their resolutions](docs/shulman.md#the-nlab-open-problems)
 - [Questions raised by Shulman](docs/shulman.md#questions-raised-by-shulman)
-- [Lean counterexamples and available proof code](lean/README.md#countermodels)
+- [Lean countermodels and proof code](lean/README.md#countermodels)
 - [Weakened and corrected statements](#weakened-and-corrected-statements)
 - [Orbifolds, the revised theorem and its axioms](orbifolds/README.md)
 - [Source credits and licenses](docs/sources.md)
@@ -23,7 +23,11 @@ failure of local connectedness. [Lawvere and Menni, §10, p. 930](https://www.ku
 **Is every cohesive geometric morphism between elementary toposes locally
 connected? Yes.** Cohesion adds Lawvere's Continuity axiom to pre-cohesion.
 Under that axiom, the morphism also has an open restriction of quality type and a
-complementary closed restriction with Boolean base. Verified in unpublished Lean. [Lawvere–Menni problem, proofs and related weakenings](docs/lawvere-menni.md)
+complementary closed restriction with Boolean base. [Lean proof](lean/Positive/Main.lean) · [Open–closed decomposition](lean/Positive/Decomposition.lean) · [Lawvere–Menni problem, proofs and related weakenings](docs/lawvere-menni.md)
+
+The Lean development uses [elementary-toposes](https://github.com/zwanzigerc/elementary-toposes).
+We gratefully acknowledge **Bhavik Mehta** for his [Lean 3 formalization](https://github.com/b-mehta/topos/tree/c9032b11789e36038bc841a1e2b486972421b983)
+and its influence on this work, including the [power-object proofs adapted for Lean 4](lean/THIRD_PARTY_NOTICES.md).
 
 ## Results on Shulman’s *Brouwer’s fixed-point theorem in real-cohesive homotopy type theory*
 
@@ -52,9 +56,11 @@ surjecting onto $\mathbb Z$. We also construct two ordinary sheaf models of
 real cohesion with crisp excluded middle and sharp choice. Analytic Markov’s
 principle and Axiom T fail in one (§8.3), and Lawvere’s Continuity axiom
 fails in the other (§10). In groupoid-valued stacks, the stronger choice
-formula (3.2) fails at $B\mathbb R$ while sharp choice (3.3) holds.
-The ordinary sheaf countermodels and the stack calculation were verified in
-unpublished Lean. Shulman’s questions about the shape of subsets of the reals,
+formula (3.2) fails at $B\mathbb R$ while sharp choice (3.3) holds for
+0-truncated index maps.
+The [ordinary sheaf countermodels](lean/README.md#countermodels) are available in Lean.
+The stack calculation was checked separately and remains unpublished.
+Shulman’s questions about the shape of subsets of the reals,
 analytic Markov’s principle, and removing crispness from the approximate IVT
 are [three of the six nLab open problems we resolve](docs/shulman.md#the-nlab-open-problems).
 [Questions and resolutions](docs/shulman.md#questions-raised-by-shulman) · [Weakened and corrected statements](docs/shulman.md#weakened-and-corrected-statements)

@@ -1,5 +1,4 @@
-import Cohesion.Cohesive
-import Mathlib.CategoryTheory.Monoidal.Closed.Types
+import Cohesion
 import Mathlib.CategoryTheory.Monoidal.Closed.Braided
 import Mathlib.CategoryTheory.Limits.Shapes.Opposites.Products
 import Mathlib.CategoryTheory.Limits.Types.Coproducts

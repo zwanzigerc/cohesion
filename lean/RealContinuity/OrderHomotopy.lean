@@ -22,10 +22,7 @@ minima of `m`. Every value of the homotopy at `τ` lies between
 tail, in every order-convex chart, and in every uniform chart ball that
 contains both paths.
 
-This order-theoretic homotopy replaces the cap–min extension `E₂` of the
-proof draft for the kernel pair of the endpoint map (approved by Colin,
-25 October 2026: the required result is the relative homotopy). It has the
-properties the descent argument uses: `H(p₀,p₁,0) = p₀`, `H(p₀,p₁,1) = p₁`,
+The relative homotopy has the properties needed for descent, namely `H(p₀,p₁,0) = p₀`, `H(p₀,p₁,1) = p₁`,
 joint continuity in the pair and the parameter on the compact-open path
 space, preservation of every parameter where the paths agree (in particular
 the common endpoints, so it is a homotopy over `K_T` and survives base
