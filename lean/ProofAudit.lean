@@ -5,6 +5,9 @@ import Counterexample
 import RealContinuity
 import PointlessEnd
 import ModalForm
+import ElementaryToposes
+import InternalHeight
+import ContinuityChoice
 import Lean.Util.CollectAxioms
 
 /-! Exhaustive axiom audit of the imported project namespaces. -/
@@ -17,7 +20,7 @@ set_option maxHeartbeats 0
 run_cmd do
   let env ← getEnv
   let allowed : List Name := [``propext, ``Classical.choice, ``Quot.sound]
-  let prefixes : List Name := [`Cohesion, `ToposPort, `Positive, `Counterexample, `Precohesion, `RealContinuity, `PointlessEnd, `ModalForm]
+  let prefixes : List Name := [`Cohesion, `ToposPort, `Positive, `Counterexample, `Precohesion, `RealContinuity, `PointlessEnd, `ModalForm, `ElementaryToposes, `InternalHeight, `ContinuityChoice]
   let mut count : Nat := 0
   for (name, _) in env.constants.toList do
     if prefixes.any (·.isPrefixOf name) then

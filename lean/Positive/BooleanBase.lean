@@ -1,3 +1,4 @@
+import ToposPort.ComplementedInclusion
 import Cohesion.Pullbacks
 import Cohesion.Precohesive
 import Mathlib.CategoryTheory.Extensive
@@ -11,8 +12,8 @@ preserves pullbacks of complemented inclusions. Together with preservation
 of binary products this implies preservation of pullbacks over objects
 whose diagonal is complemented.
 
-The assumptions are stated explicitly. Deriving extensivity from the
-elementary-topos axioms is a separate foundational obligation.
+The assumptions are stated explicitly. For elementary toposes,
+`ToposPort.elementaryTopos_finitaryExtensive` supplies extensivity.
 -/
 
 noncomputable section
@@ -24,9 +25,9 @@ namespace Positive
 universe v₁ v₂ u₁ u₂
 variable {C : Type u₁} [Category.{v₁} C] {D : Type u₂} [Category.{v₂} D]
 
-/-- A morphism is complemented when it is one leg of an actual binary coproduct. -/
-def IsComplementedInclusion {A B : C} (m : A ⟶ B) : Prop :=
-  ∃ (N : C) (n : N ⟶ B), Nonempty (IsColimit (BinaryCofan.mk m n))
+/-- The coproduct-summand condition on a morphism. -/
+abbrev IsComplementedInclusion {A B : C} (m : A ⟶ B) : Prop :=
+  ToposPort.IsComplementedInclusion m
 
 theorem map_pullback_of_coproduct
     [HasPullbacks C] [FinitaryExtensive C] [FinitaryExtensive D]
